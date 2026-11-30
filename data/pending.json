@@ -482,6 +482,15 @@
       "detected_at": "2026-11-30T19:24:25+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "CBNK",
+      "source_url": "https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses",
+      "kind": "cambio_contenido",
+      "signature": "f7957a3820eed9a0a6cc464613f003824b9bb240fb66085ad7ad697109ff8fb2",
+      "detected_at": "2026-11-30T22:20:09+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
