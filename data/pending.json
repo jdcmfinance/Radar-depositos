@@ -416,6 +416,54 @@
       "detected_at": "2026-11-27T16:23:56+00:00",
       "status": "pendiente_revision",
       "notes": "No retirar por ausencia en una consulta."
+    },
+    {
+      "bank": "BluOr Bank",
+      "months": 6,
+      "source_url": "https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([2.87], [3.34])",
+      "published_rates": [
+        2.87
+      ],
+      "observed_rates": [
+        3.34
+      ],
+      "detected_at": "2026-11-30T00:00:01+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "BluOr Bank",
+      "months": 9,
+      "source_url": "https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([2.91], [3.37])",
+      "published_rates": [
+        2.91
+      ],
+      "observed_rates": [
+        3.37
+      ],
+      "detected_at": "2026-11-30T00:00:01+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "BluOr Bank",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.2], [3.7])",
+      "published_rates": [
+        3.2
+      ],
+      "observed_rates": [
+        3.7
+      ],
+      "detected_at": "2026-11-30T00:00:01+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
