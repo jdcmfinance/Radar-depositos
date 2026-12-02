@@ -738,6 +738,15 @@
       "detected_at": "2026-12-02T12:26:50+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "Banca March",
+      "source_url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/",
+      "kind": "cambio_contenido",
+      "signature": "88e500307937b49b1ca9ebfd7c0c3403cd8ac731b4b6a6a2c3fc39e27fe4e53c",
+      "detected_at": "2026-12-02T18:07:58+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
