@@ -2,8 +2,8 @@
   "meta": {
     "project": "RadarDepósitos",
     "snapshot_date": "2026-11-25",
-    "last_checked": "2026-12-02T22:13:23+00:00",
-    "last_success": "2026-12-02T22:13:23+00:00",
+    "last_checked": "2026-12-03T00:13:05+00:00",
+    "last_success": "2026-12-03T00:13:05+00:00",
     "monitor_enabled": true,
     "monitor_details": "5 fuentes monitor anterior sin error, 19 fuentes en revisión manual, 2 fallos. Cambios nuevos pendientes de revisión.",
     "version": 3
@@ -27,7 +27,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -49,7 +49,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -71,7 +71,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -93,7 +93,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -102,8 +102,8 @@
       "bank": "Renault Bank",
       "product": "Depósito Tú+",
       "months": 12,
-      "tae": 3.24,
-      "tin": 3.2,
+      "tae": 3.34,
+      "tin": null,
       "minimum": 500,
       "maximum": 1000000,
       "country": "Francia",
@@ -112,10 +112,10 @@
       "cancellable": false,
       "payout": "Trimestral",
       "requirements": "Requiere abrir Cuenta Contigo",
-      "offer_end": "2026-12-02",
+      "offer_end": "2026-12-22",
       "source_url": "https://renaultbank.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "Renault Bank",
       "notes": "El fondo de garantía francés cubre hasta el límite aplicable, aunque el máximo de contratación sea mayor"
     },
@@ -124,8 +124,8 @@
       "bank": "Renault Bank",
       "product": "Depósito Tú+",
       "months": 24,
-      "tae": 3.44,
-      "tin": 3.4,
+      "tae": 3.55,
+      "tin": null,
       "minimum": 500,
       "maximum": 1000000,
       "country": "Francia",
@@ -134,10 +134,10 @@
       "cancellable": false,
       "payout": "Trimestral",
       "requirements": "Requiere abrir Cuenta Contigo",
-      "offer_end": "2026-12-02",
+      "offer_end": "2026-12-22",
       "source_url": "https://renaultbank.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "Renault Bank",
       "notes": "El fondo de garantía francés cubre hasta el límite aplicable, aunque el máximo de contratación sea mayor"
     },
@@ -146,8 +146,8 @@
       "bank": "Renault Bank",
       "product": "Depósito Tú+",
       "months": 36,
-      "tae": 3.55,
-      "tin": 3.5,
+      "tae": 3.65,
+      "tin": null,
       "minimum": 500,
       "maximum": 1000000,
       "country": "Francia",
@@ -156,10 +156,10 @@
       "cancellable": false,
       "payout": "Trimestral",
       "requirements": "Requiere abrir Cuenta Contigo",
-      "offer_end": "2026-12-02",
+      "offer_end": "2026-12-22",
       "source_url": "https://renaultbank.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "Renault Bank",
       "notes": "El fondo de garantía francés cubre hasta el límite aplicable, aunque el máximo de contratación sea mayor"
     },
@@ -335,7 +335,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
@@ -357,7 +357,7 @@
       "offer_end": "2026-11-30",
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "WiZink",
       "notes": "Promoción Black Friday; confirmar disponibilidad antes de contratar"
     },
@@ -379,7 +379,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
@@ -401,7 +401,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
@@ -2596,6 +2596,24 @@
       "months": 48,
       "message": "3.10% → 3.40% TAE",
       "at": "2026-12-01T10:50:46+00:00"
+    },
+    {
+      "bank": "Renault Bank",
+      "months": 12,
+      "message": "3.24% → 3.34% TAE",
+      "at": "2026-12-03T00:12:56+00:00"
+    },
+    {
+      "bank": "Renault Bank",
+      "months": 24,
+      "message": "3.44% → 3.55% TAE",
+      "at": "2026-12-03T00:12:56+00:00"
+    },
+    {
+      "bank": "Renault Bank",
+      "months": 36,
+      "message": "3.55% → 3.65% TAE",
+      "at": "2026-12-03T00:12:56+00:00"
     }
   ]
 }
