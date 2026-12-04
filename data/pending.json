@@ -827,6 +827,54 @@
       "detected_at": "2026-12-03T23:59:54+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Miraltabank",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/miraltabank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.1], [3.0])",
+      "published_rates": [
+        3.1
+      ],
+      "observed_rates": [
+        3.0
+      ],
+      "detected_at": "2026-12-04T02:38:19+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Miraltabank",
+      "months": 24,
+      "source_url": "https://www.raisin.com/es-es/bancos/miraltabank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.25], [3.1])",
+      "published_rates": [
+        3.25
+      ],
+      "observed_rates": [
+        3.1
+      ],
+      "detected_at": "2026-12-04T02:38:19+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Miraltabank",
+      "months": 36,
+      "source_url": "https://www.raisin.com/es-es/bancos/miraltabank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.38], [3.2])",
+      "published_rates": [
+        3.38
+      ],
+      "observed_rates": [
+        3.2
+      ],
+      "detected_at": "2026-12-04T02:38:19+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
