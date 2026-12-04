@@ -875,6 +875,24 @@
       "detected_at": "2026-12-04T02:38:19+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Pibank",
+      "source_url": "https://www.pibank.es/",
+      "kind": "cambio_contenido",
+      "signature": "3345fb05bec3e382178b3fbd2804c8868098a71991bcf385f86525aa30abb00d",
+      "detected_at": "2026-12-04T10:23:27+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "ING",
+      "source_url": "https://www.ing.es/depositos-naranja",
+      "kind": "cambio_contenido",
+      "signature": "ab520eaded2e7980633efa16b4838a049f0f69b34010ca7b7ba5c0d82f6b8123",
+      "detected_at": "2026-12-04T10:23:27+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }

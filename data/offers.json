@@ -2,8 +2,8 @@
   "meta": {
     "project": "RadarDepósitos",
     "snapshot_date": "2026-11-25",
-    "last_checked": "2026-12-04T08:41:27+00:00",
-    "last_success": "2026-12-04T08:41:27+00:00",
+    "last_checked": "2026-12-04T10:23:27+00:00",
+    "last_success": "2026-12-04T10:23:27+00:00",
     "monitor_enabled": true,
     "monitor_details": "5 fuentes monitor anterior sin error, 19 fuentes en revisión manual, 2 fallos. Cambios nuevos pendientes de revisión.",
     "version": 3
@@ -58,8 +58,8 @@
       "bank": "HoistSpar",
       "product": "Depósito a plazo",
       "months": 12,
-      "tae": 3.6,
-      "tin": 3.6,
+      "tae": 3.71,
+      "tin": 3.71,
       "minimum": 1,
       "maximum": 90000,
       "country": "Suecia",
@@ -2614,6 +2614,12 @@
       "months": 36,
       "message": "3.55% → 3.65% TAE",
       "at": "2026-12-03T00:12:56+00:00"
+    },
+    {
+      "bank": "HoistSpar",
+      "months": 12,
+      "message": "3.60% → 3.71% TAE",
+      "at": "2026-12-04T10:23:20+00:00"
     }
   ]
 }
