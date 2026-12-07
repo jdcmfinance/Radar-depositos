@@ -1002,6 +1002,24 @@
       "detected_at": "2026-12-06T23:58:30+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Banca March",
+      "source_url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/",
+      "kind": "cambio_contenido",
+      "signature": "67812401a51580df236c82ff5467201a9b7fe732998f17952d923fc321b314d0",
+      "detected_at": "2026-12-07T01:39:36+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "Banca March",
+      "source_url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-bonificado-12-meses/",
+      "kind": "cambio_contenido",
+      "signature": "8ad3e474ded8f679819ea43f66044d70ae45da3239af0cf923cb75c35123e6bd",
+      "detected_at": "2026-12-07T01:39:36+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
