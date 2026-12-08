@@ -1020,6 +1020,70 @@
       "detected_at": "2026-12-07T01:39:36+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "Banca Profilo",
+      "months": 6,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-profilo/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([2.97], [3.33])",
+      "published_rates": [
+        2.97
+      ],
+      "observed_rates": [
+        3.33
+      ],
+      "detected_at": "2026-12-08T01:37:10+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 3,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([1.81], [3.03])",
+      "published_rates": [
+        1.81
+      ],
+      "observed_rates": [
+        3.03
+      ],
+      "detected_at": "2026-12-08T01:37:10+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 6,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([2.87], [3.38])",
+      "published_rates": [
+        2.87
+      ],
+      "observed_rates": [
+        3.38
+      ],
+      "detected_at": "2026-12-08T01:37:10+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 9,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.01], [3.41])",
+      "published_rates": [
+        3.01
+      ],
+      "observed_rates": [
+        3.41
+      ],
+      "detected_at": "2026-12-08T01:37:10+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
