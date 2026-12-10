@@ -2,8 +2,8 @@
   "meta": {
     "project": "RadarDepósitos",
     "snapshot_date": "2026-11-25",
-    "last_checked": "2026-12-10T05:59:20+00:00",
-    "last_success": "2026-12-10T05:59:20+00:00",
+    "last_checked": "2026-12-10T08:21:29+00:00",
+    "last_success": "2026-12-10T08:21:29+00:00",
     "monitor_enabled": true,
     "monitor_details": "5 fuentes monitor anterior sin error, 19 fuentes en revisión manual, 2 fallos. Cambios nuevos pendientes de revisión.",
     "version": 3
@@ -344,8 +344,8 @@
       "bank": "WiZink",
       "product": "Depósito Black Friday",
       "months": 18,
-      "tae": 3.3,
-      "tin": 3.26,
+      "tae": 2.85,
+      "tin": null,
       "minimum": 5000,
       "maximum": 100000,
       "country": "España",
@@ -2620,6 +2620,12 @@
       "months": 12,
       "message": "3.60% → 3.71% TAE",
       "at": "2026-12-04T10:23:20+00:00"
+    },
+    {
+      "bank": "WiZink",
+      "months": 18,
+      "message": "3.30% → 2.85% TAE",
+      "at": "2026-12-10T08:21:23+00:00"
     }
   ]
 }
