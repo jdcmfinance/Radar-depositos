@@ -1183,6 +1183,86 @@
       "detected_at": "2026-12-11T12:42:05+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "Banca Sistema",
+      "months": 18,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.3], [3.55])",
+      "published_rates": [
+        3.3
+      ],
+      "observed_rates": [
+        3.55
+      ],
+      "detected_at": "2026-12-11T14:58:24+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Banca Sistema",
+      "months": 24,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.45], [3.55])",
+      "published_rates": [
+        3.45
+      ],
+      "observed_rates": [
+        3.55
+      ],
+      "detected_at": "2026-12-11T14:58:24+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Banca Sistema",
+      "months": 36,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.25], [3.55])",
+      "published_rates": [
+        3.25
+      ],
+      "observed_rates": [
+        3.55
+      ],
+      "detected_at": "2026-12-11T14:58:24+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Banca Sistema",
+      "months": 48,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.25], [3.55])",
+      "published_rates": [
+        3.25
+      ],
+      "observed_rates": [
+        3.55
+      ],
+      "detected_at": "2026-12-11T14:58:24+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Banca Sistema",
+      "months": 60,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.25], [3.55])",
+      "published_rates": [
+        3.25
+      ],
+      "observed_rates": [
+        3.55
+      ],
+      "detected_at": "2026-12-11T14:58:24+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
