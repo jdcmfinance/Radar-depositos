@@ -1124,6 +1124,38 @@
       "detected_at": "2026-12-09T17:46:42+00:00",
       "status": "pendiente_revision",
       "notes": "No retirar por ausencia en una consulta."
+    },
+    {
+      "bank": "Banca Profilo",
+      "months": 6,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-profilo/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([2.97], [3.38])",
+      "published_rates": [
+        2.97
+      ],
+      "observed_rates": [
+        3.38
+      ],
+      "detected_at": "2026-12-11T00:22:41+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "CA Auto Bank",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/ca-auto-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.2], [3.4])",
+      "published_rates": [
+        3.2
+      ],
+      "observed_rates": [
+        3.4
+      ],
+      "detected_at": "2026-12-11T00:22:41+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
