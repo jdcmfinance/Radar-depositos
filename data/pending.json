@@ -1165,6 +1165,24 @@
       "detected_at": "2026-12-11T10:56:12+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "CBNK",
+      "source_url": "https://cbnk.es/personas/depositos/nuevo-deposito-325",
+      "kind": "cambio_contenido",
+      "signature": "bda891fd3be14a21b381cc378cfc58f7c40497635d2606ff89f5ca7b2d64b508",
+      "detected_at": "2026-12-11T12:42:05+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "CBNK",
+      "source_url": "https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses",
+      "kind": "cambio_contenido",
+      "signature": "fe6a7d2bd767abfe3b545820aad367a9be79fbbfbe67e0990ca1c120bdc5bb50",
+      "detected_at": "2026-12-11T12:42:05+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
