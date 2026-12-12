@@ -25,27 +25,27 @@
   },
   "sources": {
     "renault": {
-      "checked_at": "2026-12-12T09:40:57+00:00",
+      "checked_at": "2026-12-12T11:24:03+00:00",
       "result": "ok",
       "url": "https://renaultbank.es/"
     },
     "hoist": {
-      "checked_at": "2026-12-12T09:40:57+00:00",
+      "checked_at": "2026-12-12T11:24:03+00:00",
       "result": "ok",
       "url": "https://www.hoistspar.es/"
     },
     "raisin": {
-      "checked_at": "2026-12-12T09:40:57+00:00",
+      "checked_at": "2026-12-12T11:24:03+00:00",
       "result": "ok",
       "url": "https://www.raisin.com/es-es/depositos-a-plazo-fijo/"
     },
     "myinvestor": {
-      "checked_at": "2026-12-12T09:40:57+00:00",
+      "checked_at": "2026-12-12T11:24:03+00:00",
       "result": "ok",
       "url": "https://myinvestor.es/depositos/"
     },
     "wizink": {
-      "checked_at": "2026-12-12T09:41:03+00:00",
+      "checked_at": "2026-12-12T11:24:08+00:00",
       "result": "ok",
       "url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "verified_months": [
@@ -56,25 +56,25 @@
       ]
     },
     "cetelem": {
-      "checked_at": "2026-12-12T09:41:03+00:00",
+      "checked_at": "2026-12-12T11:24:08+00:00",
       "result": "error",
       "url": "https://www.cetelem.es/ahorro-y-depositos-cetelem",
       "detail": "No se pudo extraer ninguna TAE con suficiente fiabilidad"
     },
     "ebn": {
-      "checked_at": "2026-12-12T09:41:03+00:00",
+      "checked_at": "2026-12-12T11:24:08+00:00",
       "result": "error",
       "url": "https://www.ebnbanco.com/ahorro/deposito-sinycon-plus/",
       "detail": "No se pudo extraer ninguna TAE con suficiente fiabilidad"
     },
     "openbank": {
-      "checked_at": "2026-12-12T09:41:03+00:00",
+      "checked_at": "2026-12-12T11:24:08+00:00",
       "result": "revision_manual",
       "url": "https://www.openbank.es/deposito-a-plazo-fijo/",
       "verified_months": []
     },
     "ampliacion:https://cbnk.es/personas/depositos/nuevo-deposito-325": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://cbnk.es/personas/depositos/nuevo-deposito-325",
       "bank": "CBNK",
       "mode": "review",
@@ -82,7 +82,7 @@
       "result": "revision_manual"
     },
     "ampliacion:https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses",
       "bank": "CBNK",
       "mode": "review",
@@ -90,7 +90,7 @@
       "result": "revision_manual"
     },
     "ampliacion:https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/",
       "bank": "Banca March",
       "mode": "review",
@@ -98,15 +98,15 @@
       "result": "revision_manual"
     },
     "ampliacion:https://avantio.bancamarch.es/es/depositos-bancarios/deposito-bonificado-12-meses/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-bonificado-12-meses/",
       "bank": "Banca March",
       "mode": "review",
-      "fingerprint": "996b552124f01af6d135ecda3e03aca133475c18fb73e6bd848fb0c8479e5377",
+      "fingerprint": "8ad3e474ded8f679819ea43f66044d70ae45da3239af0cf923cb75c35123e6bd",
       "result": "revision_manual"
     },
     "ampliacion:https://www.pibank.es/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.pibank.es/",
       "bank": "Pibank",
       "mode": "review",
@@ -114,20 +114,19 @@
       "result": "revision_manual"
     },
     "ampliacion:https://www.ing.es/depositos-naranja": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.ing.es/depositos-naranja",
       "bank": "ING",
       "mode": "review",
-      "result": "error",
-      "detail": "403 Client Error: Forbidden for url: https://www.ing.es/depositos-naranja",
-      "fingerprint": "d6f675b902a18e3d6155886ba23b6e398eef09fc5e9e4c278bd86e6666a006c5"
+      "fingerprint": "d6f675b902a18e3d6155886ba23b6e398eef09fc5e9e4c278bd86e6666a006c5",
+      "result": "revision_manual"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/bank-b/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/bank-b/",
       "bank": "BankB",
       "mode": "review",
-      "fingerprint": "ce979e776f328b127c41d7eefe60c7e9011e482a5907162360e740a1bfe3ec1f",
+      "fingerprint": "9a5d395e9c4601510b1d4e334d8db5fb4e413fe879ea5d353024c79762146c90",
       "result": "revision_manual",
       "rates": {
         "3": [
@@ -160,7 +159,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/banca-profilo/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/banca-profilo/",
       "bank": "Banca Profilo",
       "mode": "review",
@@ -180,7 +179,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/ca-auto-bank/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/ca-auto-bank/",
       "bank": "CA Auto Bank",
       "mode": "review",
@@ -205,7 +204,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/fjord-bank/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
       "bank": "Fjord Bank",
       "mode": "review",
@@ -242,7 +241,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/blu-or-bank-as/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
       "bank": "BluOr Bank",
       "mode": "review",
@@ -270,7 +269,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/banca-sistema/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
       "bank": "Banca Sistema",
       "mode": "review",
@@ -310,7 +309,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/miraltabank/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/miraltabank/",
       "bank": "Miraltabank",
       "mode": "review",
@@ -332,7 +331,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/achmea-bank/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/achmea-bank/",
       "bank": "Achmea Bank",
       "mode": "review",
@@ -375,7 +374,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/haitong-bank-sa-sucursal-en-espana/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/haitong-bank-sa-sucursal-en-espana/",
       "bank": "Haitong Bank",
       "mode": "review",
@@ -406,11 +405,11 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/klarna-bank-ab/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/klarna-bank-ab/",
       "bank": "Klarna",
       "mode": "review",
-      "fingerprint": "7831c340ab2cac9758d24126443d2cf2fe387eb532972954e3ac1b6891561308",
+      "fingerprint": "959c0b6bf421f8404e4f2c0babab0ec3a359113104f87126ba760d534ebc6ace",
       "result": "revision_manual",
       "rates": {
         "9": [
@@ -428,11 +427,11 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/nordax-bank-ab-publ/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/nordax-bank-ab-publ/",
       "bank": "Nordax Bank",
       "mode": "review",
-      "fingerprint": "914572d60fb41751e09fd2ba38ebea18c35cbde790517b8b1fd39684d6e200ab",
+      "fingerprint": "011038ff0e0ccc98857a8b7ea3c8f21a43bfccb1d11b1986a034cd1370a41018",
       "result": "revision_manual",
       "rates": {
         "3": [
@@ -453,7 +452,7 @@
       }
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/avarda-bank/": {
-      "checked_at": "2026-12-12T09:41:07+00:00",
+      "checked_at": "2026-12-12T11:24:12+00:00",
       "url": "https://www.raisin.com/es-es/bancos/avarda-bank/",
       "bank": "Avarda Bank",
       "mode": "review",
