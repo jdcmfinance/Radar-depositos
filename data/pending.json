@@ -1379,6 +1379,54 @@
       "detected_at": "2026-12-15T00:28:02+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.35], [3.8])",
+      "published_rates": [
+        3.35
+      ],
+      "observed_rates": [
+        3.8
+      ],
+      "detected_at": "2026-12-16T01:27:53+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 18,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.42], [3.72])",
+      "published_rates": [
+        3.42
+      ],
+      "observed_rates": [
+        3.72
+      ],
+      "detected_at": "2026-12-16T01:27:53+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 24,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.39], [3.63])",
+      "published_rates": [
+        3.39
+      ],
+      "observed_rates": [
+        3.63
+      ],
+      "detected_at": "2026-12-16T01:27:53+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
