@@ -2,10 +2,10 @@
   "meta": {
     "project": "RadarDepósitos",
     "snapshot_date": "2026-11-25",
-    "last_checked": "2026-12-17T20:53:26+00:00",
-    "last_success": "2026-12-17T20:53:26+00:00",
+    "last_checked": "2026-12-17T21:52:02+00:00",
+    "last_success": "2026-12-17T21:52:02+00:00",
     "monitor_enabled": true,
-    "monitor_details": "5 fuentes monitor anterior sin error, 19 fuentes en revisión manual, 2 fallos. Cambios nuevos pendientes de revisión.",
+    "monitor_details": "5 fuentes monitor anterior sin error, 17 fuentes en revisión manual, 4 fallos. Cambios nuevos pendientes de revisión.",
     "version": 3
   },
   "offers": [
