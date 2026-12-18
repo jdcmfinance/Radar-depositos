@@ -1463,6 +1463,22 @@
       "detected_at": "2026-12-17T09:59:49+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "Banca Profilo",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/banca-profilo/",
+      "kind": "cambio_o_nueva_variante",
+      "signature": "([3.31], [3.59])",
+      "published_rates": [
+        3.31
+      ],
+      "observed_rates": [
+        3.59
+      ],
+      "detected_at": "2026-12-18T01:17:23+00:00",
+      "status": "pendiente_revision",
+      "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
     }
   ]
 }
