@@ -25,27 +25,28 @@
   },
   "sources": {
     "renault": {
-      "checked_at": "2026-12-19T05:50:02+00:00",
+      "checked_at": "2026-12-19T07:05:51+00:00",
       "result": "ok",
       "url": "https://renaultbank.es/"
     },
     "hoist": {
-      "checked_at": "2026-12-19T05:50:02+00:00",
+      "checked_at": "2026-12-19T07:05:51+00:00",
       "result": "ok",
       "url": "https://www.hoistspar.es/"
     },
     "raisin": {
-      "checked_at": "2026-12-19T05:50:02+00:00",
-      "result": "ok",
+      "checked_at": "2026-12-19T07:05:51+00:00",
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/depositos-a-plazo-fijo/",
       "url": "https://www.raisin.com/es-es/depositos-a-plazo-fijo/"
     },
     "myinvestor": {
-      "checked_at": "2026-12-19T05:50:02+00:00",
+      "checked_at": "2026-12-19T07:05:51+00:00",
       "result": "ok",
       "url": "https://myinvestor.es/depositos/"
     },
     "wizink": {
-      "checked_at": "2026-12-19T05:50:08+00:00",
+      "checked_at": "2026-12-19T07:05:57+00:00",
       "result": "ok",
       "url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "verified_months": [
@@ -56,25 +57,25 @@
       ]
     },
     "cetelem": {
-      "checked_at": "2026-12-19T05:50:08+00:00",
+      "checked_at": "2026-12-19T07:05:57+00:00",
       "result": "error",
       "url": "https://www.cetelem.es/ahorro-y-depositos-cetelem",
       "detail": "No se pudo extraer ninguna TAE con suficiente fiabilidad"
     },
     "ebn": {
-      "checked_at": "2026-12-19T05:50:08+00:00",
+      "checked_at": "2026-12-19T07:05:57+00:00",
       "result": "error",
       "url": "https://www.ebnbanco.com/ahorro/deposito-sinycon-plus/",
       "detail": "No se pudo extraer ninguna TAE con suficiente fiabilidad"
     },
     "openbank": {
-      "checked_at": "2026-12-19T05:50:08+00:00",
+      "checked_at": "2026-12-19T07:05:57+00:00",
       "result": "revision_manual",
       "url": "https://www.openbank.es/deposito-a-plazo-fijo/",
       "verified_months": []
     },
     "ampliacion:https://cbnk.es/personas/depositos/nuevo-deposito-325": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://cbnk.es/personas/depositos/nuevo-deposito-325",
       "bank": "CBNK",
       "mode": "review",
@@ -82,7 +83,7 @@
       "result": "revision_manual"
     },
     "ampliacion:https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses",
       "bank": "CBNK",
       "mode": "review",
@@ -90,23 +91,25 @@
       "result": "revision_manual"
     },
     "ampliacion:https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/",
       "bank": "Banca March",
       "mode": "review",
-      "fingerprint": "67812401a51580df236c82ff5467201a9b7fe732998f17952d923fc321b314d0",
-      "result": "revision_manual"
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://avantio.bancamarch.es/es/depositos-bancarios/deposito-12-meses/",
+      "fingerprint": "67812401a51580df236c82ff5467201a9b7fe732998f17952d923fc321b314d0"
     },
     "ampliacion:https://avantio.bancamarch.es/es/depositos-bancarios/deposito-bonificado-12-meses/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://avantio.bancamarch.es/es/depositos-bancarios/deposito-bonificado-12-meses/",
       "bank": "Banca March",
       "mode": "review",
-      "fingerprint": "996b552124f01af6d135ecda3e03aca133475c18fb73e6bd848fb0c8479e5377",
-      "result": "revision_manual"
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://avantio.bancamarch.es/es/depositos-bancarios/deposito-bonificado-12-meses/",
+      "fingerprint": "996b552124f01af6d135ecda3e03aca133475c18fb73e6bd848fb0c8479e5377"
     },
     "ampliacion:https://www.pibank.es/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.pibank.es/",
       "bank": "Pibank",
       "mode": "review",
@@ -114,7 +117,7 @@
       "result": "revision_manual"
     },
     "ampliacion:https://www.ing.es/depositos-naranja": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.ing.es/depositos-naranja",
       "bank": "ING",
       "mode": "review",
@@ -122,344 +125,112 @@
       "result": "revision_manual"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/bank-b/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/bank-b/",
       "bank": "BankB",
       "mode": "review",
-      "fingerprint": "ce979e776f328b127c41d7eefe60c7e9011e482a5907162360e740a1bfe3ec1f",
-      "result": "revision_manual",
-      "rates": {
-        "3": [
-          1.51
-        ],
-        "12": [
-          1.5
-        ],
-        "24": [
-          1.5
-        ],
-        "36": [
-          2.3
-        ],
-        "48": [
-          3.55
-        ],
-        "60": [
-          3.6
-        ],
-        "84": [
-          3.75
-        ],
-        "96": [
-          3.75
-        ],
-        "120": [
-          3.75
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/bank-b/",
+      "fingerprint": "ce979e776f328b127c41d7eefe60c7e9011e482a5907162360e740a1bfe3ec1f"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/banca-profilo/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/banca-profilo/",
       "bank": "Banca Profilo",
       "mode": "review",
-      "fingerprint": "d104d909892e0b5d19fd3d569d57b4b41ea6eeb1998574cfbbdfabcffa0ef695",
-      "result": "revision_manual",
-      "rates": {
-        "3": [
-          2.32,
-          2.47
-        ],
-        "6": [
-          3.43
-        ],
-        "12": [
-          3.59
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/banca-profilo/",
+      "fingerprint": "d104d909892e0b5d19fd3d569d57b4b41ea6eeb1998574cfbbdfabcffa0ef695"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/ca-auto-bank/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/ca-auto-bank/",
       "bank": "CA Auto Bank",
       "mode": "review",
-      "fingerprint": "2af2184bce5fbf643e7da5cbc4d8d4b8308d7782e65c230ee3770a67d94fc862",
-      "result": "revision_manual",
-      "rates": {
-        "6": [
-          2.92
-        ],
-        "9": [
-          3.01
-        ],
-        "12": [
-          3.4
-        ],
-        "24": [
-          3.39
-        ],
-        "36": [
-          3.34
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/ca-auto-bank/",
+      "fingerprint": "2af2184bce5fbf643e7da5cbc4d8d4b8308d7782e65c230ee3770a67d94fc862"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/fjord-bank/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
       "bank": "Fjord Bank",
       "mode": "review",
-      "fingerprint": "03b9239091d149a9a4e89318c2436c2d7dbc7b28716147766115e21637b6dff6",
-      "result": "revision_manual",
-      "rates": {
-        "3": [
-          3.03
-        ],
-        "6": [
-          3.38
-        ],
-        "9": [
-          3.41
-        ],
-        "12": [
-          3.8
-        ],
-        "18": [
-          3.72
-        ],
-        "24": [
-          3.63
-        ],
-        "36": [
-          3.38
-        ],
-        "48": [
-          3.33
-        ],
-        "60": [
-          3.28
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "fingerprint": "03b9239091d149a9a4e89318c2436c2d7dbc7b28716147766115e21637b6dff6"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/blu-or-bank-as/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
       "bank": "BluOr Bank",
       "mode": "review",
-      "fingerprint": "27c54f3fb51721d853ee3b65a094f16dc45dad47bf4fb80d20da108ffdb09200",
-      "result": "revision_manual",
-      "rates": {
-        "6": [
-          3.4
-        ],
-        "9": [
-          3.37
-        ],
-        "12": [
-          3.8
-        ],
-        "24": [
-          3.63
-        ],
-        "36": [
-          3.57
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
+      "fingerprint": "27c54f3fb51721d853ee3b65a094f16dc45dad47bf4fb80d20da108ffdb09200"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/banca-sistema/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/banca-sistema/",
       "bank": "Banca Sistema",
       "mode": "review",
-      "fingerprint": "7f3a10ee4d9d97c79cadc6c73bfa7c48a057d2963787153c034cf98ae1980593",
-      "result": "revision_manual",
-      "rates": {
-        "1": [
-          2.73
-        ],
-        "3": [
-          3.19
-        ],
-        "6": [
-          3.38
-        ],
-        "12": [
-          3.55
-        ],
-        "18": [
-          3.55
-        ],
-        "24": [
-          3.55
-        ],
-        "36": [
-          3.55
-        ],
-        "48": [
-          3.55
-        ],
-        "60": [
-          3.55
-        ],
-        "120": [
-          3.0
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/banca-sistema/",
+      "fingerprint": "7f3a10ee4d9d97c79cadc6c73bfa7c48a057d2963787153c034cf98ae1980593"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/miraltabank/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/miraltabank/",
       "bank": "Miraltabank",
       "mode": "review",
-      "fingerprint": "68e77bf756d6eeb05be3912313ce6131f9fb625c63d494a7fa63984f46c136aa",
-      "result": "revision_manual",
-      "rates": {
-        "6": [
-          2.82
-        ],
-        "12": [
-          3.0
-        ],
-        "24": [
-          3.1
-        ],
-        "36": [
-          3.2
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/miraltabank/",
+      "fingerprint": "68e77bf756d6eeb05be3912313ce6131f9fb625c63d494a7fa63984f46c136aa"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/achmea-bank/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/achmea-bank/",
       "bank": "Achmea Bank",
       "mode": "review",
-      "fingerprint": "56760a931335b9d91723056cad4bb971c039eeebf97e6003cadc39473a34e914",
-      "result": "revision_manual",
-      "rates": {
-        "9": [
-          2.66
-        ],
-        "12": [
-          2.85
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/achmea-bank/",
+      "fingerprint": "56760a931335b9d91723056cad4bb971c039eeebf97e6003cadc39473a34e914"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/haitong-bank-sa-sucursal-en-espana/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/haitong-bank-sa-sucursal-en-espana/",
       "bank": "Haitong Bank",
       "mode": "review",
-      "fingerprint": "f3f065c223fef6056e88ebc13d76fb5b2118c1db3e60638bd772c8036c2ea4a5",
-      "result": "revision_manual",
-      "rates": {
-        "3": [
-          1.58
-        ],
-        "6": [
-          1.58
-        ],
-        "9": [
-          1.57
-        ],
-        "12": [
-          1.57
-        ],
-        "18": [
-          1.62
-        ],
-        "24": [
-          3.1
-        ],
-        "36": [
-          3.14
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/haitong-bank-sa-sucursal-en-espana/",
+      "fingerprint": "f3f065c223fef6056e88ebc13d76fb5b2118c1db3e60638bd772c8036c2ea4a5"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/klarna-bank-ab/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/klarna-bank-ab/",
       "bank": "Klarna",
       "mode": "review",
-      "fingerprint": "07abd794c9f62a4e0e1cca063ca17e135fe6fd2ab4e0380dd8c0268d7793f5c4",
-      "result": "revision_manual",
-      "rates": {
-        "3": [
-          2.83
-        ],
-        "6": [
-          2.87
-        ],
-        "9": [
-          2.36
-        ],
-        "12": [
-          2.87
-        ],
-        "18": [
-          3.0
-        ],
-        "24": [
-          2.96
-        ],
-        "36": [
-          3.0
-        ],
-        "48": [
-          3.05
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/klarna-bank-ab/",
+      "fingerprint": "07abd794c9f62a4e0e1cca063ca17e135fe6fd2ab4e0380dd8c0268d7793f5c4"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/nordax-bank-ab-publ/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/nordax-bank-ab-publ/",
       "bank": "Nordax Bank",
       "mode": "review",
-      "fingerprint": "914572d60fb41751e09fd2ba38ebea18c35cbde790517b8b1fd39684d6e200ab",
-      "result": "revision_manual",
-      "rates": {
-        "3": [
-          2.0
-        ],
-        "6": [
-          1.91
-        ],
-        "9": [
-          1.88
-        ],
-        "12": [
-          2.0
-        ],
-        "24": [
-          3.05
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/nordax-bank-ab-publ/",
+      "fingerprint": "914572d60fb41751e09fd2ba38ebea18c35cbde790517b8b1fd39684d6e200ab"
     },
     "ampliacion:https://www.raisin.com/es-es/bancos/avarda-bank/": {
-      "checked_at": "2026-12-19T05:50:11+00:00",
+      "checked_at": "2026-12-19T07:06:01+00:00",
       "url": "https://www.raisin.com/es-es/bancos/avarda-bank/",
       "bank": "Avarda Bank",
       "mode": "review",
-      "fingerprint": "ff55158e81f4fbe4fd77beb609474b7e1852fc2585496c913ea769c2de275dba",
-      "result": "revision_manual",
-      "rates": {
-        "6": [
-          2.87
-        ],
-        "12": [
-          3.0
-        ],
-        "24": [
-          3.05
-        ],
-        "36": [
-          3.05
-        ],
-        "48": [
-          3.15
-        ],
-        "60": [
-          3.25
-        ]
-      }
+      "result": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.raisin.com/es-es/bancos/avarda-bank/",
+      "fingerprint": "ff55158e81f4fbe4fd77beb609474b7e1852fc2585496c913ea769c2de275dba"
     }
   }
 }
