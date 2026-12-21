@@ -1498,6 +1498,15 @@
       "detected_at": "2026-12-18T17:46:59+00:00",
       "status": "pendiente_revision",
       "notes": "No retirar por ausencia en una consulta."
+    },
+    {
+      "bank": "ING",
+      "source_url": "https://www.ing.es/depositos-naranja",
+      "kind": "cambio_contenido",
+      "signature": "128eeff1162d58839eca3ef5ac061f31a62d6960a12a7c26a6b98b94663d7244",
+      "detected_at": "2026-12-21T16:59:30+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
