@@ -99,6 +99,36 @@ PARSERS = {'wizink': parse_wizink, 'cetelem': parse_cetelem,
            'ebn': parse_ebn, 'openbank': parse_openbank}
 
 
+def expired(row):
+    # La fecha final es inclusiva, igual que en el escaparate web.
+    end = row.get('offer_end')
+    return bool(end and end < DATE)
+
+
+def detect_hidden_offers(db, pending, bank, url, rates):
+    """Una TAE detectada no reactiva una campaña caducada."""
+    hidden = []
+    for months, rate in sorted(rates.items()):
+        if not 0.1 <= rate <= 10:
+            continue
+        rows = [r for r in db['offers']
+                if r.get('bank') == bank and r.get('months') == months]
+        if not rows or any(not expired(r) for r in rows):
+            continue
+        hidden.append(months)
+        candidate = {'bank': bank, 'months': months, 'tae': rate,
+            'source_url': url, 'kind': 'oferta_oculta_por_caducidad',
+            'status': 'pendiente_revision', 'detected_at': NOW,
+            'notes': 'TAE detectada, pero todas las fichas del plazo están caducadas. '
+                     'Verificar si existe oferta vigente y sus condiciones; no reactivar la promoción.'}
+        if not any(all(x.get(k) == candidate[k] for k in
+                       ('bank', 'months', 'tae', 'kind', 'source_url'))
+                   and x.get('status') == 'pendiente_revision'
+                   for x in pending['candidates']):
+            pending['candidates'].append(candidate)
+    return hidden
+
+
 def main():
     db = load(OFFER_PATH, None)
     if not db:
@@ -120,11 +150,17 @@ def main():
             state['sources'][key] = {'checked_at': NOW,
                 'result': 'ok' if rates else 'revision_manual', 'url': url,
                 'verified_months': sorted(rates)}
+            hidden = detect_hidden_offers(db, pending, bank, url, rates)
+            if hidden:
+                state['sources'][key].update(result='revision_manual',
+                    hidden_months=hidden,
+                    detail='TAE detectadas con todas las fichas del plazo caducadas')
+                print(f'AVISO {bank}: plazos ocultos por caducidad: {hidden}', file=sys.stderr)
             for row in db['offers']:
                 if row.get('bank') != bank:
                     continue
                 months = row.get('months')
-                if months not in rates:
+                if months not in rates or expired(row):
                     continue
                 # No actualizar productos con variantes distintas del mismo plazo.
                 if key == 'openbank':
