@@ -342,10 +342,10 @@
     {
       "id": "wizink-18",
       "bank": "WiZink",
-      "product": "Depósito Black Friday",
+      "product": "Depósito WiZink 18 meses",
       "months": 18,
       "tae": 2.85,
-      "tin": null,
+      "tin": 2.82,
       "minimum": 5000,
       "maximum": 100000,
       "country": "España",
@@ -354,12 +354,12 @@
       "cancellable": true,
       "payout": "Trimestral",
       "requirements": "Cuenta de ahorro asociada gratuita; 12, 18 y 36 meses requieren dinero procedente de otra entidad",
-      "offer_end": "2026-11-30",
+      "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
       "observed_at": "2026-12-22",
       "source_label": "WiZink",
-      "notes": "Promoción Black Friday; confirmar disponibilidad antes de contratar"
+      "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
     {
       "id": "wizink-25",
