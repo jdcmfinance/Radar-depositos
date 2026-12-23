@@ -1685,6 +1685,16 @@
       "detected_at": "2026-12-23T01:23:40+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "BluOr Bank",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/blu-or-bank-as/",
+      "kind": "plazo_no_encontrado",
+      "signature": "[3.8]",
+      "detected_at": "2026-12-23T19:59:10+00:00",
+      "status": "pendiente_revision",
+      "notes": "No retirar por ausencia en una consulta."
     }
   ]
 }
