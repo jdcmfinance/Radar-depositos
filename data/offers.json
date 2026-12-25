@@ -2,8 +2,8 @@
   "meta": {
     "project": "RadarDepósitos",
     "snapshot_date": "2026-11-25",
-    "last_checked": "2026-12-24T21:20:10+00:00",
-    "last_success": "2026-12-24T21:20:10+00:00",
+    "last_checked": "2026-12-25T02:37:57+00:00",
+    "last_success": "2026-12-25T02:37:57+00:00",
     "monitor_enabled": true,
     "monitor_details": "5 fuentes monitor anterior sin error, 19 fuentes en revisión manual, 2 fallos. Cambios nuevos pendientes de revisión.",
     "version": 3
@@ -27,7 +27,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -49,7 +49,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -71,7 +71,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -93,7 +93,7 @@
       "offer_end": null,
       "source_url": "https://www.hoistspar.es/",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "HoistSpar",
       "notes": "Renovación automática salvo indicación contraria"
     },
@@ -115,7 +115,7 @@
       "offer_end": "2027-01-19",
       "source_url": "https://doc.renaultbank.es/documentacion-legal/tarifas-comisiones-publico-RenaultBank.pdf",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "Renault Bank · tarifas oficiales",
       "notes": "El fondo de garantía francés cubre hasta el límite aplicable, aunque el máximo de contratación sea mayor"
     },
@@ -137,7 +137,7 @@
       "offer_end": "2027-01-19",
       "source_url": "https://doc.renaultbank.es/documentacion-legal/tarifas-comisiones-publico-RenaultBank.pdf",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "Renault Bank · tarifas oficiales",
       "notes": "El fondo de garantía francés cubre hasta el límite aplicable, aunque el máximo de contratación sea mayor"
     },
@@ -159,7 +159,7 @@
       "offer_end": "2027-01-19",
       "source_url": "https://doc.renaultbank.es/documentacion-legal/tarifas-comisiones-publico-RenaultBank.pdf",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "Renault Bank · tarifas oficiales",
       "notes": "El fondo de garantía francés cubre hasta el límite aplicable, aunque el máximo de contratación sea mayor"
     },
@@ -379,7 +379,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
@@ -401,7 +401,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
@@ -423,7 +423,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
@@ -445,7 +445,7 @@
       "offer_end": null,
       "source_url": "https://www.wizink.es/public/productos-ahorro/deposito-plazo-fijo",
       "source_type": "entidad",
-      "observed_at": "2026-12-24",
+      "observed_at": "2026-12-25",
       "source_label": "WiZink",
       "notes": "Cuenta vinculada al depósito remunerada al 0 %"
     },
