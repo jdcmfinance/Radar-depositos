@@ -1765,6 +1765,15 @@
       "detected_at": "2026-12-28T07:18:22+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Pibank",
+      "source_url": "https://www.pibank.es/",
+      "kind": "cambio_contenido",
+      "signature": "41efbca6628f9d72d6bb575da08d9f2e396582bdae97a046856b824cee8b5322",
+      "detected_at": "2026-12-28T20:04:58+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
