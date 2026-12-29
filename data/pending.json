@@ -1783,6 +1783,33 @@
       "detected_at": "2026-12-29T03:00:02+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "CBNK",
+      "source_url": "https://cbnk.es/personas/depositos/nuevo-deposito-325",
+      "kind": "cambio_contenido",
+      "signature": "47c0a713c4cba418b763d74f064f54014bd10708d4b22a392e4fee57cc9925cd",
+      "detected_at": "2026-12-29T18:53:45+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "CBNK",
+      "source_url": "https://www.cbnk.es/personas/depositos/Deposito-extra-a-12-meses",
+      "kind": "cambio_contenido",
+      "signature": "82ead1fdcb01d21cc1635f72d0e9a529017218e205e32e026c704a5447dabab2",
+      "detected_at": "2026-12-29T18:53:45+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "Pibank",
+      "source_url": "https://www.pibank.es/",
+      "kind": "cambio_contenido",
+      "signature": "a8bd3704bd77b45d1987ac640388a665105717a28179e535f209d42b87e80f96",
+      "detected_at": "2026-12-29T18:53:45+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
