@@ -1774,6 +1774,15 @@
       "detected_at": "2026-12-28T20:04:58+00:00",
       "status": "pendiente_revision",
       "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
+    },
+    {
+      "bank": "ING",
+      "source_url": "https://www.ing.es/depositos-naranja",
+      "kind": "cambio_contenido",
+      "signature": "8fd616f6bb2347a8ccb9c46a964664f2760d4481617b5eddcce0e798a41b6297",
+      "detected_at": "2026-12-29T03:00:02+00:00",
+      "status": "pendiente_revision",
+      "notes": "La página cambió; puede ser un cambio ajeno al depósito. Revisar manualmente."
     }
   ]
 }
