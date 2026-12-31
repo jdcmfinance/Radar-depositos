@@ -1840,6 +1840,26 @@
       "detected_at": "2026-12-30T00:44:47+00:00",
       "status": "pendiente_revision",
       "notes": "No publicado automáticamente; verificar producto, vigencia y condiciones."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 12,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "plazo_no_encontrado",
+      "signature": "[3.8]",
+      "detected_at": "2026-12-31T00:46:40+00:00",
+      "status": "pendiente_revision",
+      "notes": "No retirar por ausencia en una consulta."
+    },
+    {
+      "bank": "Fjord Bank",
+      "months": 18,
+      "source_url": "https://www.raisin.com/es-es/bancos/fjord-bank/",
+      "kind": "plazo_no_encontrado",
+      "signature": "[3.72]",
+      "detected_at": "2026-12-31T00:46:40+00:00",
+      "status": "pendiente_revision",
+      "notes": "No retirar por ausencia en una consulta."
     }
   ]
 }
