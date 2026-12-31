@@ -20,7 +20,7 @@
       "maximum": 90000,
       "country": "Suecia",
       "guarantee": "Suecia · 1.150.000 SEK por cliente",
-      "cancellation": "Penalización del 1% por retirada anticipada (plazos hasta 12 meses)",
+      "cancellation": "Comisión del 1% del importe retirado por cancelación anticipada; sin comisión si se ejerce el desistimiento de 14 días.",
       "cancellable": true,
       "payout": "Al vencimiento",
       "requirements": "Mayor de 18 años y residente fiscal en España",
@@ -29,7 +29,7 @@
       "source_type": "entidad",
       "observed_at": "2026-12-31",
       "source_label": "HoistSpar",
-      "notes": "Renovación automática salvo indicación contraria"
+      "notes": "Renovación automática salvo indicación contraria. El límite de 90.000 € es por depositante y entidad, incluidos los intereses devengados (información oficial del producto)."
     },
     {
       "id": "hoist-6",
@@ -42,7 +42,7 @@
       "maximum": 90000,
       "country": "Suecia",
       "guarantee": "Suecia · 1.150.000 SEK por cliente",
-      "cancellation": "Penalización del 1% por retirada anticipada (plazos hasta 12 meses)",
+      "cancellation": "Comisión del 1% del importe retirado por cancelación anticipada; sin comisión si se ejerce el desistimiento de 14 días.",
       "cancellable": true,
       "payout": "Al vencimiento",
       "requirements": "Mayor de 18 años y residente fiscal en España",
@@ -51,7 +51,7 @@
       "source_type": "entidad",
       "observed_at": "2026-12-31",
       "source_label": "HoistSpar",
-      "notes": "Renovación automática salvo indicación contraria"
+      "notes": "Renovación automática salvo indicación contraria. El límite de 90.000 € es por depositante y entidad, incluidos los intereses devengados (información oficial del producto)."
     },
     {
       "id": "hoist-12",
@@ -64,7 +64,7 @@
       "maximum": 90000,
       "country": "Suecia",
       "guarantee": "Suecia · 1.150.000 SEK por cliente",
-      "cancellation": "Penalización del 1% por retirada anticipada (plazos hasta 12 meses)",
+      "cancellation": "Comisión del 1% del importe retirado por cancelación anticipada; sin comisión si se ejerce el desistimiento de 14 días.",
       "cancellable": true,
       "payout": "Al vencimiento",
       "requirements": "Mayor de 18 años y residente fiscal en España",
@@ -73,7 +73,7 @@
       "source_type": "entidad",
       "observed_at": "2026-12-31",
       "source_label": "HoistSpar",
-      "notes": "Renovación automática salvo indicación contraria"
+      "notes": "Renovación automática salvo indicación contraria. El límite de 90.000 € es por depositante y entidad, incluidos los intereses devengados (información oficial del producto)."
     },
     {
       "id": "hoist-24",
@@ -86,7 +86,7 @@
       "maximum": 90000,
       "country": "Suecia",
       "guarantee": "Suecia · 1.150.000 SEK por cliente",
-      "cancellation": "Penalización del 2% por retirada anticipada (plazos superiores a 12 meses)",
+      "cancellation": "Comisión del 2% del importe retirado por cancelación anticipada; sin comisión si se ejerce el desistimiento de 14 días.",
       "cancellable": true,
       "payout": "Al vencimiento",
       "requirements": "Mayor de 18 años y residente fiscal en España",
@@ -95,7 +95,7 @@
       "source_type": "entidad",
       "observed_at": "2026-12-31",
       "source_label": "HoistSpar",
-      "notes": "Renovación automática salvo indicación contraria"
+      "notes": "Renovación automática salvo indicación contraria. El límite de 90.000 € es por depositante y entidad, incluidos los intereses devengados (información oficial del producto)."
     },
     {
       "id": "renault-12",
@@ -727,13 +727,13 @@
       "cancellation": "Si se cancela antes del vencimiento, interés del 0,20 % TAE por el tiempo transcurrido",
       "cancellable": true,
       "payout": "Al vencimiento",
-      "requirements": "Dinero procedente de fuera de Openbank; domiciliar nómina, pensión, prestación o ingreso mensual externo de al menos 900 €",
+      "requirements": "Dinero nuevo; domiciliar nómina, pensión, prestación o ingreso mensual externo de al menos 900 € durante al menos 4 de los 6 meses, en cuenta asociada de la que seas titular.",
       "offer_end": null,
       "source_url": "https://www.openbank.es/deposito-a-plazo-fijo/",
       "source_type": "entidad",
-      "observed_at": "2026-11-23",
+      "observed_at": "2026-12-31",
       "source_label": "Openbank",
-      "notes": "Tipo condicionado a vinculación e incremento de saldo; condiciones y fechas de referencia deben confirmarse en la fuente."
+      "notes": "Para clientes actuales, la rentabilidad se aplica al incremento del saldo total en Openbank respecto al 30/09/2026. Para nuevos clientes, desde 1 €; sin máximo. Si no se cumplen las condiciones de ingresos, 2,75 % TAE (2,73 % TIN)."
     },
     {
       "id": "openbank-6-sin-ingresos",
@@ -749,13 +749,13 @@
       "cancellation": "Si se cancela antes del vencimiento, interés del 0,20 % TAE por el tiempo transcurrido",
       "cancellable": true,
       "payout": "Al vencimiento",
-      "requirements": "Dinero nuevo procedente de fuera del banco; verificar fecha de referencia del saldo",
+      "requirements": "Dinero nuevo; para clientes actuales, incremento del saldo total en Openbank respecto al 30/09/2026. No exige domiciliar ingresos.",
       "offer_end": null,
       "source_url": "https://www.openbank.es/deposito-a-plazo-fijo/",
       "source_type": "entidad",
-      "observed_at": "2026-11-23",
+      "observed_at": "2026-12-31",
       "source_label": "Openbank",
-      "notes": "Tipo de 6 meses sin cumplir condiciones de ingreso recurrente; confirmar requisitos de incremento de saldo y vigencia."
+      "notes": "Para nuevos clientes desde 1 €; sin máximo. Tipo del 2,75 % TAE sin necesidad de cumplir condiciones de ingresos recurrentes."
     },
     {
       "id": "cbnk-6-325",
